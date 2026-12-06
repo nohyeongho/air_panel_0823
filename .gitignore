@@ -3,8 +3,16 @@
 npm/
 appdata/
 *.tmp
+__pycache__/
+~$*
 
 # OS 및 시스템 파일
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 대용량 원본 백업 및 중간 작업 파일
+downloaded_images/
+01_판넬_원본백업/
+01_판넬_이미지목록_백업.xlsx
+01_판넬_이미지목록_매칭완료.xlsx
